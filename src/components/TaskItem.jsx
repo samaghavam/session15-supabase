@@ -1,10 +1,10 @@
 import InputField from "./shared/InputField";
 
-function TaskItem() {
+function TaskItem({ task }) {
   return (
     <li className="border border-gray-200 rounded-2xl p-5 shadow-md bg-gradient-to-r from-white to-indigo-50 hover:shadow-lg transition">
-      <h3 className="text-xl font-semibold text-indigo-700">task Title</h3>
-      <p className="text-gray-700 mt-1">Task description</p>
+      <h3 className="text-xl font-semibold text-indigo-700">{task.title}</h3>
+      <p className="text-gray-700 mt-1">{task.description}</p>
 
       <div className="mt-4 space-y-2">
         <InputField placeholder="Edit description" type="text" />
